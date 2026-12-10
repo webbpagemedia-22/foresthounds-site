@@ -139,6 +139,7 @@ footer p{margin:0}
 .post-grid{display:grid;grid-template-columns:minmax(0,36rem) minmax(0,1fr);gap:3.5rem;align-items:start;padding-bottom:5rem}
 .post-side{order:2;position:sticky;top:1.5rem;display:grid;gap:1.5rem}
 .post-book{background:var(--paper);border:2px solid var(--ink);border-radius:16px;padding:1.5rem}
+.post-book h2{font-size:1.3rem}
 .post-book p{font-size:.95rem}
 .post-body > :first-child{margin-top:0}
 .post-body h2{font-size:clamp(1.45rem,2.4vw,1.8rem);margin:2.2em 0 .6em}
